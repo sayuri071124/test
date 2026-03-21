@@ -15,17 +15,17 @@ class CreateProductsTable extends Migration
     {
         Schema::create('products', function (Blueprint $table) {
             $table->id();
-            $table->string(name);
-            $table->integer(price)->unsigned();
-            $table->string(image_path)->nullable();
-            $table->string(description);
+            $table->string('product_name');
+            $table->integer('price')->unsigned();
+            $table->string('image_path')->nullable();
+            $table->string('description');
             $table->timestamps();
         });
     }
 
     /**
      * Reverse the migrations.
-     * 
+     *
      *
      * @return void
      */
