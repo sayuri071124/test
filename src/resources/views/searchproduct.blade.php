@@ -33,7 +33,7 @@
                   @foreach($categories as $id => $category_name)
                   <option value="{{ $id }}">
                     {{ $category_name }}
-                  </option>  
+                  </option>
                   @endforeach
                 </select>
               </div>

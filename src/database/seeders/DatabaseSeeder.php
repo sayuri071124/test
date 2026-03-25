@@ -23,7 +23,7 @@ class DatabaseSeeder extends Seeder
         DB::table('products')->insert([
             'id' => 2,
             'product_name' => 'ストロベリー',
-            'price' => 1,200
+            'price' => 1200
         ]);
         DB::table('products')->insert([
             'id' => 3,
@@ -38,12 +38,12 @@ class DatabaseSeeder extends Seeder
         DB::table('products')->insert([
             'id' => 5,
             'product_name' => 'ピーチ',
-            'price' => 1,000
+            'price' => 1000
         ]);
         DB::table('products')->insert([
             'id' => 6,
             'product_name' => 'シャインマスカット',
-            'price' => 1,400
+            'price' => 1400
         ]);
         DB::table('products')->insert([
             'id' => 7,
@@ -53,7 +53,7 @@ class DatabaseSeeder extends Seeder
         DB::table('products')->insert([
             'id' => 8,
             'product_name' => 'ブドウ',
-            'price' => 1,100
+            'price' => 1100
         ]);
         DB::table('products')->insert([
             'id' => 9,
