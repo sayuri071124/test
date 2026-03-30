@@ -5,6 +5,7 @@ namespace Database\Seeders;
 use Illuminate\Support\Facades\DB;
 use App\Models\Product;
 use Illuminate\Database\Seeder;
+use Carbon\Carbon;
 
 class DatabaseSeeder extends Seeder
 {
@@ -16,55 +17,76 @@ class DatabaseSeeder extends Seeder
     public function run()
     {
         DB::table('products')->insert([
-           'id' => 1,
-           'product_name' => 'キウイ',
-           'price' => 800
+            'id' => 1,
+            'name' => 'キウイ',
+            'price' => 800,
+            'image_path' => 'products/kiwi.jpg',
+            'description' => 'キウイは甘みと酸味のバランスが絶妙なフルです。ビタミンCなどの栄養素も豊富のため、美肌効果や疲労回復効果も期待できます。もぎたてフルーツのスムージーをお召し上がりください！ ',
         ]);
         DB::table('products')->insert([
             'id' => 2,
-            'product_name' => 'ストロベリー',
-            'price' => 1200
+            'name' => 'ストロベリー',
+            'price' => 1200,
+            'image_path' => 'products/strawberry.jpg',
+            'description' => '大人から子供まで大人気のストロベリー。当店では鮮度抜群の完熟いちごを使用しています。ビタミンCはもちろん食物繊維も豊富なため、腸内環境の改善も期待できます。もぎたてフルーツのスムージーをお召し上がりください！ ',
         ]);
         DB::table('products')->insert([
             'id' => 3,
-            'product_name' => 'オレンジ',
-            'price' => 850
+            'name' => 'オレンジ',
+            'price' => 850,
+            'image_path' => 'products/orange.jpg',
+            'description' => '当店では酸味と甘みのバランスが抜群のネーブルオレンジを使用しています。酸味は控えめで、甘さと濃厚な果汁が魅力の商品です。もぎたてフルーツのスムージをお召し上がりください！ ',
         ]);
         DB::table('products')->insert([
             'id' => 4,
-            'product_name' => 'スイカ',
-            'price' => 700
+            'name' => 'スイカ',
+            'price' => 700,
+            'image_path' => 'products/watermelon.jpg',
+            'description' => '甘くてシャリシャリ食感が魅力のスイカ。全体の90％が水分のため、暑い日の水分補給や熱中症予防、カロリーが気になる方にもおすすめの商品です。もぎたてフルーツのスムージーをお召し上がりください！ ',
         ]);
         DB::table('products')->insert([
             'id' => 5,
-            'product_name' => 'ピーチ',
-            'price' => 1000
+            'name' => 'ピーチ',
+            'price' => 1000,
+            'image_path' => 'products/peach.jpg',
+            'description' => '豊潤な香りととろけるような甘さが魅力のピーチ。美味しさはもちろん見た目の可愛さも抜群の商品です。ビタミンEが豊富なため、生活習慣病の予防にもおすすめです。もぎたてフルーツのスムージーをお召し上がりください！ ',
         ]);
         DB::table('products')->insert([
             'id' => 6,
-            'product_name' => 'シャインマスカット',
-            'price' => 1400
+            'name' => 'シャインマスカット',
+            'price' => 1400,
+            'image_path' => 'products/muscat.jpg',
+            'description' => '爽やかな香りと上品な甘みが特長的なシャインマスカットは大人から子どもまで大人気のフルーツです。疲れた脳や体のエネルギー補給にも最適の商品です。もぎたてフルーツのスムージーをお召し上がりください！ ',
         ]);
         DB::table('products')->insert([
             'id' => 7,
-            'product_name' => 'パイナップル',
-            'price' => 800
+            'name' => 'パイナップル',
+            'price' => 800,
+            'image_path' => 'products/pineapple.jpg',
+            'description' => '甘酸っぱさとトロピカルな香りが特徴のパイナップル。当店では甘さと酸味のバランスが絶妙な国産のパイナップルを使用しています。もぎたてフルーツのスムージをお召し上がりください！ ',
         ]);
         DB::table('products')->insert([
             'id' => 8,
-            'product_name' => 'ブドウ',
-            'price' => 1100
+            'name' => 'ブドウ',
+            'price' => 1100,
+            'image_path' => 'products/grapes.jpg',
+            'description' => 'ブドウの中でも人気の高い国産の「巨峰」を使用しています。高い糖度と適度な酸味が魅力で、鮮やかなパープルで見た目も可愛い商品です。もぎたてフルーツのスムージーをお召し上がりください！ ',
         ]);
         DB::table('products')->insert([
             'id' => 9,
-            'product_name' => 'バナナ',
-            'price' => 600
+            'name' => 'バナナ',
+            'price' => 600,
+            'image_path' => 'products/banana.jpg',
+            'description' => '低カロリーでありながら栄養満点のため、ダイエット中の方にもおすすめの商品です。1杯でバナナの濃厚な甘みを存分に堪能できます。もぎたてフルーツのスムージーをお召し上がりください！ ',
         ]);
         DB::table('products')->insert([
             'id' => 10,
-            'product_name' => 'メロン',
-            'price' => 900
+            'name' => 'メロン',
+            'price' => 900,
+            'image_path' => 'products/melon.jpg',
+            'description' => '香りがよくジューシーで品のある甘さが人気のメロンスムージー。カリウムが多く含まれているためむくみ解消効果も抜群です。もぎたてフルーツのスムージーをお召し上がりください！ ',
         ]);
     }
         // \App\Models\User::factory(10)->create();
 }
+
