@@ -15,10 +15,10 @@ class CreateProductsTable extends Migration
     {
         Schema::create('products', function (Blueprint $table) {
             $table->id();
-            $table->string('product_name');
-            $table->integer('price')->unsigned();
+            $table->string('name');
+            $table->integer('price');
             $table->string('image_path')->nullable();
-            $table->string('description');
+            $table->text('description')->nullable();
             $table->timestamps();
         });
     }
@@ -31,5 +31,5 @@ class CreateProductsTable extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists(products);}
+        Schema::dropIfExists('products');}
 }
